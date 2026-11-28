@@ -42,3 +42,18 @@ safety rules, instrument operation, calibration, faults and equipment status.
 2. "How much isopropyl alcohol may be stored in the cabinet?" (page 4)
 3. "Which test instruments are out of service or in maintenance?" (CSV query)
 4. "What is the torque for the PLC trainer terminals?" (no evidence: must refuse)
+
+## Run the project
+
+```powershell
+.\\.venv\\Scripts\\python.exe -m streamlit run app.py
+```
+
+Open the local URL shown by Streamlit. The application reads the PDFs and CSV
+from `data/` on startup. It does not require an API key.
+
+## Run tests
+
+```powershell
+.\\.venv\\Scripts\\python.exe -m pytest -q
+```
