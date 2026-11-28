@@ -1,0 +1,41 @@
+asset_id,equipment_name,model,location,status,last_calibration_date,responsible_technician,notes
+LAB-101,Digital multimeter,Fluke 117,Bench A1,In service,2025-03-14,M. Trabelsi,
+LAB-102,Digital multimeter,Fluke 117,Bench A2,In service,2025-03-14,M. Trabelsi,
+LAB-103,Digital multimeter,UNI-T UT61E,Bench A3,In service,2024-11-02,M. Trabelsi,
+LAB-104,Digital multimeter,UNI-T UT61E,Bench A4,Out of service,2024-11-02,S. Ben Ali,Display blank; fault report FR-2025-041 class S2
+LAB-105,Digital multimeter,Fluke 117,Bench A5,In service,,M. Trabelsi,Calibration label missing; needs re-verification
+LAB-106,Digital multimeter,Fluke 117,Bench A6,In service,2025-03-14,M. Trabelsi,
+LAB-110,Bench power supply,Rigol DP832,Bench B1,In service,2025-01-20,M. Trabelsi,
+LAB-111,Bench power supply,Rigol DP832,Bench B2,In service,2025-01-20,M. Trabelsi,
+LAB-112,Bench power supply,Korad KA3005P,Bench B3,In service,2024-09-30,S. Ben Ali,
+LAB-113,Bench power supply,Korad KA3005P,Bench B4,Out of service,2024-09-30,S. Ben Ali,"Trips bench fuse; locked out, class S2"
+LAB-118,ESD tester,Desco 19290,Entrance,In service,2025-05-06,M. Trabelsi,
+LAB-120,Soldering station,Hakko FX-888D,Bench C1,In service,2025-02-11,M. Trabelsi,
+LAB-121,Soldering station,Hakko FX-888D,Bench C2,In service,2025-02-11,M. Trabelsi,
+LAB-122,Soldering station,Hakko FX-888D,Bench C3,Maintenance,2024-08-15,S. Ben Ali,Tip temperature low; S3 fault open since 2025-10-02
+LAB-125,Soldering station,Weller WE1010,Bench C6,In service,,M. Trabelsi,
+LAB-130,PLC trainer,Siemens S7-1200,Bench D1,In service,,S. Ben Ali,Firmware check due this semester
+LAB-131,PLC trainer,Siemens S7-1200,Bench D2,In service,,S. Ben Ali,
+LAB-132,PLC trainer,Allen-Bradley Micro850,Bench D3,Out of service,,S. Ben Ali,Ethernet port damaged; S2
+LAB-134,PLC trainer,Siemens S7-1200,Bench D5,In service,,S. Ben Ali,
+LAB-136,Digital multimeter,Keysight U1232A,Bench A6,In service,2025-06-11,M. Trabelsi,
+LAB-137,Digital multimeter,Keysight U1232A,Bench A7,In service,2025-06-11,M. Trabelsi,
+LAB-138,Digital multimeter,Fluke 117,Bench A8,In service,2024-11-04,M. Trabelsi,Probe set replaced 2025-02
+LAB-139,Bench power supply,Rohde & Schwarz NGE100,Bench B5,In service,2025-01-22,S. Ben Ali,
+LAB-140,Bench power supply,Rohde & Schwarz NGE100,Bench B6,Out of service,,S. Ben Ali,Channel 2 dead; FR-2025-047; S2
+LAB-141,Bench power supply,Rigol DP832,Bench B7,In service,2024-09-30,S. Ben Ali,Calibration due 2025-09-30
+LAB-142,Soldering station,Weller WE1010,Bench C1,In service,2025-02-18,S. Ben Ali,
+LAB-143,Soldering station,Weller WE1010,Bench C2,In service,2025-02-18,S. Ben Ali,
+LAB-144,Soldering station,Hakko FX-888D,Bench C3,In service,2024-10-09,S. Ben Ali,Tip temperature within 5 C of set point
+LAB-145,Soldering station,Hakko FX-888D,Bench C4,In service,,S. Ben Ali,Temperature check not recorded
+LAB-146,Hot air rework station,Quick 861DW,Bench C5,In service,2025-03-27,S. Ben Ali,
+LAB-147,Oscilloscope,Hantek DSO2D10,Bench E1,In service,2025-04-15,M. Trabelsi,Probe compensation checked 2025-04
+LAB-148,Oscilloscope,Hantek DSO2D10,Bench E2,In service,2025-04-15,M. Trabelsi,
+LAB-149,Oscilloscope,Rigol DS1102Z-E,Bench E3,Maintenance,2024-05-20,M. Trabelsi,Channel 2 unstable; under repair since 2025-09-30
+LAB-150,Function generator,Rigol DG1022Z,Bench E4,In service,2025-04-15,M. Trabelsi,
+LAB-151,Function generator,Rigol DG1022Z,Bench E5,In service,2025-04-15,M. Trabelsi,
+LAB-152,LCR meter,BK Precision 878B,Bench E6,In service,2024-12-03,M. Trabelsi,Kelvin clips only
+LAB-153,ESD tester,Desco 19280,Entrance,In service,,S. Ben Ali,No calibration required; verify daily with reference resistor
+LAB-154,PLC trainer,Allen-Bradley Micro850,Bench D4,In service,2025-05-06,S. Ben Ali,
+LAB-155,PLC trainer,Siemens S7-1200,Bench D6,In service,2025-05-06,S. Ben Ali,Ob network switch port 3 reserved for the trainer
+LAB-156,Solder fume extractor,Weller WFE2S,Bench C1-C5,In service,,S. Ben Ali,Filter replaced 2025-07-14
